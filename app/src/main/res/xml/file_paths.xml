@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- For camera images saved in app-specific external storage -->
+    <external-files-path
+        name="external_images"
+        path="Pictures/" />
+
+    <!-- General external files directory -->
+    <external-files-path
+        name="external_files"
+        path="." />
+
+    <!-- Cache directory (temporary files) -->
+    <cache-path
+        name="cache"
+        path="." />
+
+    <!-- Internal storage (rarely needed, but safe to include) -->
+    <files-path
+        name="internal_files"
+        path="." />
+
+</paths>
